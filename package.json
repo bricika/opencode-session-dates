@@ -1,0 +1,35 @@
+{
+  "name": "opencode-session-dates",
+  "version": "0.1.0",
+  "description": "Show last-updated dates on OpenCode Desktop Home session rows",
+  "type": "module",
+  "license": "MIT",
+  "author": "bricika",
+  "homepage": "https://github.com/bricika/opencode-session-dates#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bricika/opencode-session-dates.git"
+  },
+  "bugs": {
+    "url": "https://github.com/bricika/opencode-session-dates/issues"
+  },
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "opencode-desktop",
+    "session",
+    "dates",
+    "history"
+  ],
+  "files": [
+    "gui-experimental.cjs",
+    "README.md",
+    "LICENSE"
+  ],
+  "exports": {
+    "./gui-experimental": "./gui-experimental.cjs"
+  },
+  "scripts": {
+    "test": "node --check gui-experimental.cjs"
+  }
+}
