@@ -5,6 +5,9 @@
   "type": "module",
   "license": "MIT",
   "author": "bricika",
+  "publishConfig": {
+    "access": "public"
+  },
   "homepage": "https://github.com/bricika/opencode-session-dates#readme",
   "repository": {
     "type": "git",
@@ -30,6 +33,7 @@
     "./gui-experimental": "./gui-experimental.cjs"
   },
   "scripts": {
-    "test": "node --check gui-experimental.cjs"
+    "test": "node --check gui-experimental.cjs",
+    "prepublishOnly": "npm test"
   }
 }
